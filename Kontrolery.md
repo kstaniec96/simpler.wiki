@@ -1,1 +1,1 @@
-> W tej sekcji dowiesz się, czym są kontrolery, jak je tworzyć i implementować. Wszystkie kontrolery powinny znajdować się w katalogu `./project/Http/Controllers`.
+> W tej sekcji dowiesz się, czym są kontrolery, jak je tworzyć i zaimplementować w projekcie. Wszystkie kontrolery powinny znajdować się w katalogu `./project/Http/Controllers`.
