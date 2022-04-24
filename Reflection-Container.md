@@ -1,0 +1,1 @@
+> W tej sekcji dowiesz się, czym jest klasa Reflection Container i do czego służy.
