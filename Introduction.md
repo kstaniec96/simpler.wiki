@@ -59,14 +59,15 @@ Instalacja Simpler'a odbywa się tylko za pomocą sklonowania repozytorium https
 1. Skopiować plik `.env.example` jako `.env` i umieścić go w głównym katalogu projektu za pomocą polecenia `cp .env.example .env`
 2. Uzupełnić plik konfiguracyjny `.env` i uzupełnić dane do połączenia się z bazą danych.
 3. Zainstalować wszystkie potrzebne biblioteki za pomocą polecenia `php composer.phar install` lub `composer install`.
-4. Zainstalować program do uruchomienia lokalnie serwera Apache bądź Nginx np. [XAMPP](https://www.apachefriends.org/pl/index.html) lub [Valet](https://laravel.com/docs/9.x/valet).
+4. Wygenerować klucz projektu za pomocą polecenia `php console project:key`.
+5. Zainstalować program do uruchomienia lokalnie serwera Apache bądź Nginx np. [XAMPP](https://www.apachefriends.org/pl/index.html) lub [Valet](https://laravel.com/docs/9.x/valet).
 
 Po poprawnej instalacji powinna pojawić się strona startowa:
 
 ![](https://i.imgur.com/uA4atyW.png)
 
 # Getting Started
-Katalogi Twojego projektu mogą się prezentować następująco:
+Katalogi Twojego projektu mogą prezentować się następująco:
 
     .
     ├── project
