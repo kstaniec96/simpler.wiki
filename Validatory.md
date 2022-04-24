@@ -1,1 +1,0 @@
-> W tej sekcji dowiesz się, czym są validatory, jak je tworzyć i zaimplementować w projekcie. Wszystkie validatory powinny znajdować się w katalogu `./project/Http/Validators`.
