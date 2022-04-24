@@ -1,0 +1,1 @@
+> W tej sekcji dowiesz się, w jaki sposób możesz zarządzać i wyświetlać tłumaczenia treści w swoim projekcie.
