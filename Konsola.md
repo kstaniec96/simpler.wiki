@@ -1,0 +1,1 @@
+> W tej sekcji dowiesz się, w jaki sposób tworzyć polecenia konsolowe, które będą wykonywać określone akcje.
