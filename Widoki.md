@@ -1,0 +1,1 @@
+> W tej sekcji dowiesz się, czym są widoki, jak je tworzyć i zaimplementować w projekcie. Wszystkie widoki i ich składowe powinny znajdować się w katalogu `./resources/views`.
