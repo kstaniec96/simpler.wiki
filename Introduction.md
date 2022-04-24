@@ -154,3 +154,5 @@ Route::api([
     'name' => 'home',
 ], [HomeController::class, 'api']);
 ```
+
+i tyle Twój bardzo prosty projekt jest gotowy, bardziej zaawansowane funkcjonalności znajdziesz w dalszej części dokumentacji.
