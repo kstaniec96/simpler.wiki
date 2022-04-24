@@ -1,0 +1,1 @@
+> W tej sekcji dowiesz się, w jaki sposób tworzyć i wysyłać wiadomości e-mail.
