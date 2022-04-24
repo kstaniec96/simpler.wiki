@@ -1,7 +1,7 @@
 Zanim zaczniesz korzystać z Simpler'a.
 
 # Struktura katalogów
-Struktura katalogów wraz z krótkim wyjaśnieniem.
+Struktura katalogów wraz z krótkim opisem.
 
     simpler
     ├── app
