@@ -53,3 +53,50 @@ Struktura katalogu wraz z krótkim wyjaśnieniem.
     │   └── Unit
     │
     ├── vendor
+
+# Instalacja
+Instalacja Simpler'a odbywa się tylko za pomocą sklonowania repozytorium https://github.com/kstaniec96/simpler. Po sklonowaniu repozytorium należy:
+1. Skopiować plik `.env.example` jako `.env` i umieścić go w głównym katalogu projektu za pomocą polecenia `cp .env.example .env`
+2. Uzupełnić plik konfiguracyjny `.env` i uzupełnić dane do połączenia się z bazą danych.
+3. Zainstalować wszystkie potrzebne biblioteki za pomocą polecenia `php composer.phar install` lub `composer install`.
+4. Zainstalować program do uruchomienia lokalnie serwera Apache bądź Nginx np. [XAMPP](https://www.apachefriends.org/pl/index.html) lub [Valet](https://laravel.com/docs/9.x/valet).
+
+Po poprawnej instalacji powinna pojawić się strona startowa:
+
+![](https://i.imgur.com/uA4atyW.png)
+
+# Pierwsze kroki
+Katalogi Twojego projektu mogą się prezentować następująco:
+
+    .
+    ├── project
+    │   └── Console
+    │   └── Exceptions
+    │   └── Http
+    │      └── Controllers
+    │      └── Middlewares
+    │      └── Validators
+    │   └── Interfaces
+    │   └── Models
+    │   └── Services
+    │   └── helpers.php
+    │
+    ├── public    
+    │   └── assets
+    │   └── uploads
+    │       
+    ├── resources
+    │   └── lang
+    │   └── templates
+    │   └── views
+    │      └── layouts
+    │      └── pages
+    │      └── partials
+    │
+    ├── routes 
+    ├── storage
+    │   └── project
+    │      └── users
+    ├── tests
+    │   └── Feature
+    │   └── Unit
