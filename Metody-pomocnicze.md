@@ -1,0 +1,1 @@
+> W tej sekcji dowiesz się wszystkiego na temat metod pomocniczych, które zostały zaimplementowane.
