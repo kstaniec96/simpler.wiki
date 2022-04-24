@@ -5,6 +5,6 @@ Simpler jest bardzo prostym, elastycznym i lekkim framework'iem PHP wpieranym pr
 * Obsługa plików oraz katalogów,
 * Sesje oraz pliki Cookie,
 * Dostęp do bazy danych,
-* Obsługa Request oraz Response,
+* Obsługa żądań oraz odpowiedzi,
 * Obsługa wiersza poleceń,
 * i wiele innych
