@@ -1,0 +1,1 @@
+> W tej sekcji dowiesz się, jak odbierać i zarządzać wszystkimi żądaniami tzw. Request'y.
