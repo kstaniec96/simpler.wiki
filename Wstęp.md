@@ -60,7 +60,7 @@ Struktura katalogów wraz z krótkim opisem.
 * `Katalog project` - główny katalog projektu, w którym powinna zostać umieszczona cała logika aplikacji.
 * `Katalog project\Console` - przechowywane są w nim klasy do obsługi poleceń konsolowych.
 * `Katalog project\Exceptions` - przechowywane są w nim własne klasy wyjątków.
-* `Katalog project\Http` - przechowywane są w nim wszystkie kontrolery, middlewary oraz validatory danych z formularzy.
+* `Katalog project\Http` - przechowywane są w nim wszystkie kontrolery, middlewary oraz walidatory danych z formularza.
 * `Katalog project\Interfaces` - powinny być w nim przechowywane wszystkie interfejsy zaimplementowane w katalogu `project\Services`.
 * `Katalog project\Services` - powinny być w nim przechowywane wszystkie klasy, które zawierają logikę projektu.
 * `Plik project\helpers.php` - powinien zawierać wszystkie podręczne funkcje.
