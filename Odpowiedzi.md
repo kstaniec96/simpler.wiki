@@ -1,0 +1,1 @@
+> W tej sekcji dowiesz się, jak odbierać odpowiedzi z API i odpowiednio nimi zarządzać.
