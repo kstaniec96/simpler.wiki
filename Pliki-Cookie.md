@@ -1,0 +1,1 @@
+> W tej sekcji dowiesz się, czym są pliki cookie, jak je tworzyć i nimi zarządzać.
