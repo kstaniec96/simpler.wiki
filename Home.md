@@ -13,5 +13,5 @@ Simpler jest bardzo prostym i lekkim framework'iem PHP wykorzystujący kilka pop
 
 Spis treści:
 1. **Wprowadzenie**
-    - [Catalog Structure](https://github.com/sopskirk/simpler/wiki/Introduction#catalog-structure)
-    - [Getting Started](https://github.com/sopskirk/simpler/wiki/Introduction#getting-started)
+    - [Struktura katalogów](https://github.com/sopskirk/simpler/wiki/Introduction#catalog-structure)
+    - [Pierwsze kroki](https://github.com/sopskirk/simpler/wiki/Introduction#getting-started)
