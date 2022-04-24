@@ -1,0 +1,1 @@
+> W tej sekcji dowiesz się, czym są sesje, jak je tworzyć i nimi zarządzać.
