@@ -1,0 +1,1 @@
+> W tej sekcji dowiesz się wszystkiego na temat pozostałych funkcjonalności Framework'a m.in. o notacji kropkowej i manipulacji datą,
