@@ -8,11 +8,3 @@ Simpler jest bardzo prostym, elastycznym i lekkim framework'iem PHP wpieranym pr
 * Obsługa Request oraz Response,
 * Obsługa wiersza poleceń,
 * i wiele innych
-
-***
-
-Spis treści:
-1. **Wprowadzenie**
-    - [Struktura katalogów](https://github.com/kstaniec96/simpler/wiki/Introduction#directory-structure)
-    - [Instalacja](https://github.com/kstaniec96/simpler/wiki/Introduction#installation)
-    - [Pierwsze kroki](https://github.com/kstaniec96/simpler/wiki/Introduction#getting-started)
