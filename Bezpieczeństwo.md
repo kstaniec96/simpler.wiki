@@ -1,0 +1,1 @@
+> W tej sekcji dowiesz się w jaki sposób jest zabezpieczony Twój projekt przed różnymi zagrożeniami m.in. XSS oraz CSRF.
