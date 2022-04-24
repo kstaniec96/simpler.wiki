@@ -1,4 +1,4 @@
-Zanim zaczniesz korzystać z Simpler'a.
+> W tej sekcji dowiesz się, jak zainstalować, a później utworzyć swój pierwszy projekt.
 
 # Struktura katalogów
 Struktura katalogów wraz z krótkim opisem.
