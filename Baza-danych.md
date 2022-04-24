@@ -1,0 +1,1 @@
+> W tej sekcji dowiesz się, jak zarządzać swoją bazą danych, tworzyć migracje, fixtury oraz tzw. faktorki. Ponadto dowiesz się wszystkiego na temat modeli i relacji pomiędzy nimi.
