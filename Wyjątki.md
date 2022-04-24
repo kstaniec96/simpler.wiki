@@ -1,0 +1,1 @@
+> W tej sekcji dowiesz się, jak tworzyć własne wyjątki, logować i przechwytywać błędy.
