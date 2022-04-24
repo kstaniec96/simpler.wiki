@@ -1,1 +1,0 @@
-> W tej sekcji dowiesz się, czym są serwisy i interfejsy, jak je tworzyć i zaimplementować w projekcie. Wszystkie serwisy powinny znajdować się w katalogu `./project/Http/Services`, a interfejsy w katalogu `./project/Http/Interfaces`.
