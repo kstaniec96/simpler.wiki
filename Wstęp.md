@@ -10,9 +10,9 @@ Struktura katalogów wraz z krótkim wyjaśnieniem.
     │   └── Utils
     ├── config
     ├── db       
-    │   └── factories           # Testowe dane
-    │   └── fixtures            # Domyślne dane do tabel w db
-    │   └── migrations          # Migracje tabel oraz modyfikacje
+    │   └── factories
+    │   └── fixtures
+    │   └── migrations
     │
     ├── project
     │   └── Console
