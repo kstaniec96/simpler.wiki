@@ -1,0 +1,1 @@
+> W tej sekcji dowiesz się, w jaki sposób możesz skonfigurować swój projekt oraz, jak pobierać wartości ze wskazanych konfiguracji.
