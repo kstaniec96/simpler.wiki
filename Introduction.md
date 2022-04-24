@@ -1,6 +1,6 @@
 Zanim zaczniesz korzystać z Simpler'a.
 
-# Struktura katalogów
+# Directory structure
 Struktura katalogów wraz z krótkim wyjaśnieniem.
 
     simpler
@@ -54,7 +54,7 @@ Struktura katalogów wraz z krótkim wyjaśnieniem.
     │
     ├── vendor
 
-# Instalacja
+# Installation
 Instalacja Simpler'a odbywa się tylko za pomocą sklonowania repozytorium https://github.com/kstaniec96/simpler. Po sklonowaniu repozytorium należy:
 1. Skopiować plik `.env.example` jako `.env` i umieścić go w głównym katalogu projektu za pomocą polecenia `cp .env.example .env`
 2. Uzupełnić plik konfiguracyjny `.env` i uzupełnić dane do połączenia się z bazą danych.
@@ -65,7 +65,7 @@ Po poprawnej instalacji powinna pojawić się strona startowa:
 
 ![](https://i.imgur.com/uA4atyW.png)
 
-# Pierwsze kroki
+# Getting Started
 Katalogi Twojego projektu mogą się prezentować następująco:
 
     .
