@@ -1,0 +1,1 @@
+> W tej sekcji dowiesz się wszystkiego na temat klas pomocniczych, które zostały zaimplementowane.
