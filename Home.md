@@ -9,6 +9,8 @@ Simpler jest bardzo prostym i lekkim framework'iem PHP wykorzystujący kilka pop
 * Obsługa wiersza poleceń,
 * i wiele innych
 
+***
+
 Spis treści:
 1. **Wprowadzenie**
     - [Catalog Structure](https://github.com/sopskirk/simpler/wiki/Introduction#catalog-structure)
