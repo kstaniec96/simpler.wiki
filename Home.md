@@ -8,10 +8,7 @@ Simpler jest bardzo prostym, elastycznym i lekkim framework'iem PHP wpieranym pr
 * Obsługa żądań oraz odpowiedzi,
 * Walidacja danych z formularza,
 * Obsługa wiersza poleceń,
-* i wiele innych
-
-## Wstęp
-> W tej sekcji dowiesz się, jak zainstalować, a później jak utworzyć i skonfigurować swój pierwszy projekt.
+* i wiele innych.
 
 ### Struktura katalogów
 Struktura katalogów wraz z krótkim opisem.
