@@ -27,7 +27,7 @@ Auth::refresh(): bool;
 
 ***
 
-### Dane zalogowanego użytkownika
+### Dane użytkownika
 Do pobrania danych aktualnie zalogowanego użytkownika służy metoda `user` klasy `Simpler\Components\Auth`:
 
 ```php
@@ -37,7 +37,7 @@ Auth::user(null|string|array $relations = null): ?Model;
 
 ***
 
-### ID zalogowanego użytkownika
+### ID użytkownika
 Do pobrania ID zalogowanego użytkownika służy metoda `id` klasy `Simpler\Components\Auth`:
 
 ```php
@@ -47,7 +47,7 @@ Auth::id(): ?string;
 
 ***
 
-### Użytkownik zalogowany
+### Zalogowany
 Do sprawdzenia, czy użytkownik jest zalogowany służy metoda `check` klasy `Simpler\Components\Auth`:
 
 ```php
@@ -55,7 +55,7 @@ Auth::check(): bool;
 ```
 > Metoda zwraca `true` w przypadku, gdy użytkownik jest zalogowany.
 
-### Użytkownik niezalogowany
+### Niezalogowany
 Do sprawdzenia, czy użytkownik jest niezalogowany służy metoda `guest` klasy `Simpler\Components\Auth`:
 
 ```php
