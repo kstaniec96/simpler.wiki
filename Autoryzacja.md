@@ -37,7 +37,7 @@ Auth::user(null|string|array $relations = null): ?Model;
 
 ***
 
-### ID użytkownika
+### Pobranie ID
 Do pobrania ID zalogowanego użytkownika służy metoda `id` klasy `Simpler\Components\Auth\Auth`:
 
 ```php
@@ -123,7 +123,7 @@ AuthToken::check(): bool;
 
 ***
 
-### ID użytkownika - API
+### Pobranie ID
 Do pobrania ID zalogowanego użytkownika służy metoda `id` klasy `Simpler\Components\Auth\AuthToken`:
 
 ```php
