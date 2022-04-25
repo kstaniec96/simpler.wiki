@@ -71,7 +71,7 @@ Auth::logout(): bool;
 ```
 > Metoda zwraca `true` w przypadku, gdy użytkownik został pomyślnie wylogowany.
 
-## Autoryzacja po API
+## Autoryzacja API
 Do autoryzacji użytkownika po API wykorzystywane jest `JWT` oraz `Bearer Token`, do całej obsługi autoryzacji wykorzystywana jest klasa `Simpler\Components\Auth\AuthToken`. Wykorzystywany jest algorytm `HS512`, do popranego działania autoryzacji należy wygenerować sekretny klucz za pomocą polecenia:
 ```php
 php console jwt:secret
