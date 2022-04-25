@@ -1,6 +1,6 @@
 > W tej sekcji dowiesz się, jak zainstalować, a później jak utworzyć i skonfigurować swój pierwszy projekt.
 
-# Struktura katalogów
+### Struktura katalogów
 Struktura katalogów wraz z krótkim opisem.
 
     simpler
@@ -70,7 +70,9 @@ Struktura katalogów wraz z krótkim opisem.
 * `Katalog storage` - przechowywane są w nim logi oraz cache widoków. Ponadto pliki typu `stub` zawierające szablony klas. Dodatkowo w podkatalogu `users` powinny znajdować się wszystkie pliki wgrane przez użytkowników projektu.
 * `Katalog tests` - przechowywane są w nim wszystkie testy funkcjonalności projektu.
 
-# Instalacja
+***
+
+### Instalacja
 Instalacja Simpler'a odbywa się tylko za pomocą sklonowania repozytorium https://github.com/kstaniec96/simpler. Po sklonowaniu repozytorium należy:
 1. Skopiować plik `.env.example` jako `.env` i umieścić go w głównym katalogu projektu za pomocą polecenia `cp .env.example .env`
 2. Uzupełnić plik konfiguracyjny `.env` i uzupełnić dane do połączenia się z bazą danych.
@@ -85,7 +87,9 @@ Po poprawnej instalacji powinna pojawić się strona startowa:
 
 Gratulacje! Od tego momentu możesz zacząć pracować nad swoim projektem.
 
-# Pierwsze kroki
+***
+
+### Pierwsze kroki
 Po poprawnej instalacji Simpler'a możesz teraz utworzyć swój pierwszy projekt, w tym celu musimy najpierw utworzyć kontroler:<br>
 `php console controller:create HomeController`
 
